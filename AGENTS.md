@@ -16,7 +16,7 @@ tools/test runs all these tests after each other. This is also the script CI bot
 
 ## AOT tests
 
-AOT tests run on x64 and arm64 Linux. `tools/rt --aot` runs runtime tests in AOT mode without requiring a per-file annotation.
+AOT tests run on x64 and arm64 Linux, arm64 macOS and x64 Windows. `tools/rt --aot` runs runtime tests in AOT mode without requiring a per-file annotation.
 
 To compile a file in AOT mode and run the resulting binary:
 
